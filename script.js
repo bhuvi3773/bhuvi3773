@@ -175,16 +175,15 @@
       auxiliaryTriggers.push(
         gsap.fromTo(
           capBlocks,
-          { opacity: 0, y: 24 },
+          { y: 18 },
           {
-            opacity: 1,
             y: 0,
-            duration: 0.65,
-            stagger: 0.09,
+            duration: 0.6,
+            stagger: 0.08,
             ease: 'power3.out',
             scrollTrigger: {
               trigger: '.capabilities-grid',
-              start: 'top 82%',
+              start: 'top 86%',
               once: true
             }
           }
@@ -283,6 +282,15 @@
   // 5. Staggered Scroll Reveals for Roles & Capabilities (Once)
   // --------------------------------------------------------------------------
   const revealEls = [...document.querySelectorAll('[data-reveal]')];
+  const revealVisible = () => {
+    const cutoff = window.innerHeight + 240;
+    revealEls.forEach((el) => {
+      if (el.classList.contains('is-in')) return;
+      if (el.getBoundingClientRect().top <= cutoff) {
+        el.classList.add('is-in');
+      }
+    });
+  };
   if (revealEls.length && 'IntersectionObserver' in window && isMotionAllowed()) {
     const revealIO = new IntersectionObserver((entries) => {
       for (const entry of entries) {
@@ -290,9 +298,11 @@
         revealIO.unobserve(entry.target);
         entry.target.classList.add('is-in');
       }
-    }, { rootMargin: '60px 0px 60px 0px', threshold: 0 });
+    }, { rootMargin: '240px 0px 240px 0px', threshold: 0 });
 
     revealEls.forEach((el) => revealIO.observe(el));
+    window.addEventListener('scroll', revealVisible, { passive: true });
+    revealVisible();
   } else {
     revealEls.forEach((el) => el.classList.add('is-in'));
   }
