@@ -4,3 +4,4 @@ screenshots/
 *.log
 
 .vercel
+.taste-skill/

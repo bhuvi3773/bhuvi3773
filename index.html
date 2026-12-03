@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Venkata Bhuvan Lolla — Full-Stack & Applied AI Engineer</title>
-  <meta name="description" content="Portfolio of Venkata Bhuvan Lolla. Full Stack Developer Intern at OneBridge Infotech building live e-commerce web applications, video streaming LMS platforms, financial data analytics, and deep learning computer vision pipelines.">
-  <meta name="keywords" content="Venkata Bhuvan Lolla, Full Stack Developer, AI ML Engineer, Data Analytics, Next.js, React, TypeScript, Prisma, Python, PyTorch, TensorFlow">
+  <title>Venkata Bhuvan Lolla — Full-Stack and Applied AI Engineer</title>
+  <meta name="description" content="Portfolio of Venkata Bhuvan Lolla, Full Stack Developer Intern at OneBridge Infotech. Production Next.js web applications, e-commerce platforms, and applied deep learning systems.">
   <meta name="author" content="Venkata Bhuvan Lolla">
-  <meta name="theme-color" content="#070709">
+  <meta name="theme-color" content="#111111">
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Venkata Bhuvan Lolla — Full-Stack & Applied AI Engineer">
-  <meta property="og:description" content="Explore my live deployed web applications, machine learning diagnostics, and quantitative data analytics.">
+  <meta property="og:title" content="Venkata Bhuvan Lolla — Full-Stack and Applied AI Engineer">
+  <meta property="og:description" content="Live web applications, applied deep learning pipelines, and custom web templates built by Venkata Bhuvan Lolla.">
   <meta property="og:url" content="https://bhuvan-portfolio-three.vercel.app">
 
-  <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500&family=Imbue:opsz,wght@10..100,400&display=swap" rel="stylesheet">
 
-  <!-- Stylesheet -->
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/scenes/stage.css">
   <link rel="stylesheet" href="styles.css">
 
-  <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Venkata Bhuvan Lolla",
-    "jobTitle": "Full-Stack Software Engineer & Applied AI Developer",
+    "jobTitle": "Full-Stack Software Engineer and Applied AI Developer",
     "worksFor": {
       "@type": "Organization",
       "name": "OneBridge Infotech"
@@ -44,720 +44,498 @@
   }
   </script>
 </head>
-<body>
+<body id="top">
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Floating Glass Navigation -->
-  <div class="header-wrapper">
-    <header class="glass-nav">
-      <a href="#main-content" class="brand" aria-label="Home">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span>Venkata Bhuvan Lolla</span>
-        <span class="brand-handle">/ bhuvi3773</span>
-      </a>
+  <!-- Grounded Top Navigation -->
+  <header class="site-header wrap">
+    <div class="header-inner">
+      <a href="#top" class="wordmark">Venkata Bhuvan Lolla</a>
 
-      <nav aria-label="Main Navigation">
-        <ul class="nav-menu">
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#templates" class="nav-link">Templates</a></li>
-          <li><a href="#disciplines" class="nav-link">Specialties</a></li>
-          <li><a href="#experience" class="nav-link">Experience</a></li>
-          <li><a href="resume.html" class="nav-link">Resume</a></li>
-        </ul>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#templates" class="nav-link">Templates</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="resume.html" class="nav-link">Resume</a>
       </nav>
 
-      <div class="nav-actions">
-        <a href="#contact" class="btn-nav-primary">Get in Touch ↗</a>
+      <div class="header-actions">
+        <button id="motionToggle" class="motion-toggle" type="button" aria-pressed="true" aria-label="Toggle page animations">
+          <span class="motion-label">Motion: On</span>
+        </button>
+        <a href="#contact" class="button nav-cta">Contact</a>
+        <button id="mobileMenuBtn" class="menu-trigger" type="button" aria-expanded="false" aria-controls="mobileDrawer">
+          Menu
+        </button>
       </div>
-    </header>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileDrawer" class="mobile-drawer" hidden>
+    <div class="mobile-drawer-inner wrap">
+      <div class="mobile-drawer-top">
+        <span class="wordmark">Venkata Bhuvan Lolla</span>
+        <button id="mobileCloseBtn" class="menu-trigger" type="button" aria-label="Close navigation menu">Close</button>
+      </div>
+      <nav class="mobile-nav-links" aria-label="Mobile navigation">
+        <a href="#work" class="mobile-link">Work</a>
+        <a href="#templates" class="mobile-link">Templates</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="resume.html" class="mobile-link">Resume</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+      </nav>
+    </div>
   </div>
 
   <main id="main-content">
-    <div class="container">
 
-      <!-- Hero Section -->
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-header-row">
-          <div class="hero-content">
-            <div class="availability-badge">
-              <span class="pulse-dot" aria-hidden="true"></span>
-              <span>Available for SDE & Full-Stack Roles • B.Tech CSE (AIML, 2025)</span>
-            </div>
+    <!-- Hero Section -->
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="grid hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="display lines">
+            <span class="line"><span data-line style="--i:0">Venkata&nbsp;Bhuvan</span></span>
+            <span class="line"><span data-line style="--i:1">Lolla</span></span>
+          </h1>
 
-            <h1 id="hero-title" class="hero-headline">
-              Venkata Bhuvan Lolla.<br>
-              <em>Full-Stack & Applied AI Engineer.</em>
-            </h1>
-
-            <p class="hero-bio">
-              Software Engineer with a B.Tech in Computer Science (AIML, 2025). Currently working as a <strong>Full Stack Developer Intern at OneBridge Infotech</strong>. I design and build production web applications using <strong>Next.js, React 19, TypeScript, and PostgreSQL</strong>, paired with applied machine learning, computer vision, and statistical data analytics in Python.
-            </p>
-
-            <div class="hero-cta-group">
-              <a href="#projects" class="btn-pill-primary">Explore Featured Projects ↓</a>
-              <a href="#templates" class="btn-pill-secondary">Web Templates Showcase ↓</a>
-              <a href="resume.html" class="btn-pill-secondary">View Complete Resume ↗</a>
-              <a href="https://github.com/bhuvi3773" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary">GitHub Profile ↗</a>
-            </div>
-          </div>
-
-          <!-- Circular Profile Photo in Space -->
-          <div class="hero-avatar-wrapper">
-            <div class="avatar-ring">
-              <img src="assets/profile-bhuvan.jpg" alt="Venkata Bhuvan Lolla" class="hero-avatar-img">
-            </div>
-            <div class="avatar-caption">
-              <span class="avatar-name">Venkata Bhuvan</span>
-              <span class="avatar-role">Full-Stack & Applied AI</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Metric Snapshot Strip -->
-        <div class="snapshot-strip">
-          <div class="snapshot-item">
-            <span class="snapshot-num">7.75</span>
-            <span class="snapshot-label">CGPA • B.Tech CSE (AIML)</span>
-          </div>
-          <div class="snapshot-item">
-            <span class="snapshot-num">3</span>
-            <span class="snapshot-label">Industry Internships</span>
-          </div>
-          <div class="snapshot-item">
-            <span class="snapshot-num">8+</span>
-            <span class="snapshot-label">Live Deployed Sites & Models</span>
-          </div>
-          <div class="snapshot-item">
-            <span class="snapshot-num">100%</span>
-            <span class="snapshot-label">Production Code & Real Architecture</span>
-          </div>
-        </div>
-      </section>
-
-      <!-- Featured Projects Section -->
-      <section id="projects" aria-labelledby="projects-heading">
-        <div class="section-header">
-          <div>
-            <span class="section-eyebrow">CURATED WORK</span>
-            <h2 id="projects-heading" class="section-title">Flagship Systems, <em>Live Apps & Models</em></h2>
-          </div>
-
-          <!-- Dynamic Category Filter -->
-          <div class="filter-pills" role="tablist" aria-label="Project Filter">
-            <button class="filter-btn active" role="tab" aria-selected="true" data-category="all">All Projects (4)</button>
-            <button class="filter-btn" role="tab" aria-selected="false" data-category="fullstack">Full-Stack Systems (2)</button>
-            <button class="filter-btn" role="tab" aria-selected="false" data-category="aiml">AI & Data Analytics (2)</button>
-          </div>
-        </div>
-
-        <div class="projects-grid">
-
-          <!-- 1. Snappy Gifts (E-Commerce Platform) -->
-          <article class="project-card" data-category="fullstack">
-            <div class="project-meta-top">
-              <span class="project-index">01 / PERSONALIZED E-COMMERCE PLATFORM</span>
-              <span class="project-category-tag">Live on Vercel</span>
-            </div>
-
-            <h3 class="project-title">Snappy Gifts — Luxury E-Commerce & Personalization Platform</h3>
-            <p class="project-summary">
-              Full-featured gifting e-commerce platform offering 24K gold custom laser-engraved keepsakes, luxury gift hampers, festive collections, and real-time product preview rendering. Engineered with Next.js App Router, React 19, TypeScript, and dynamic cart state management.
-            </p>
-
-            <!-- Starting Page Browser Frame with Real Overview -->
-            <div class="interface-frame">
-              <div class="interface-header">
-                <div class="browser-dots">
-                  <span class="browser-dot dot-red"></span>
-                  <span class="browser-dot dot-yellow"></span>
-                  <span class="browser-dot dot-green"></span>
-                </div>
-                <div class="interface-bar-content">
-                  <span>🔒</span>
-                  <a href="https://snappy-gifts-lh78s2g3g-bhuvans-projects-562d62e1.vercel.app" target="_blank" rel="noopener noreferrer">https://snappy-gifts-lh78s2g3g-bhuvans-projects-562d62e1.vercel.app</a>
-                </div>
-                <span class="interface-badge badge-live">● LIVE ON VERCEL</span>
-              </div>
-              <div class="preview-media-wrapper">
-                <img src="assets/preview-snappy.png" alt="Snappy Gifts Luxury E-Commerce Storefront Starting Page" class="starting-page-img" loading="lazy">
-                <div class="preview-hover-overlay">
-                  <span class="overlay-caption">Snappy Gifts Luxury Storefront • Live on Vercel</span>
-                  <a href="https://snappy-gifts-lh78s2g3g-bhuvans-projects-562d62e1.vercel.app" target="_blank" rel="noopener noreferrer" class="overlay-btn">
-                    Launch Live Storefront ↗
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <ul class="engineering-spec-list">
-              <li>Built real-time product preview rendering allowing customers to preview custom names and inscriptions.</li>
-              <li>Engineered persistent shopping cart state handling variant selections, price calculations, and item quantities.</li>
-              <li>Structured modular component hierarchy with clean separation between UI presentation and state logic.</li>
-              <li>Configured Playwright test scripts and automated workflow scripts for regression verification.</li>
-            </ul>
-
-            <div class="project-footer">
-              <div class="tag-list">
-                <span class="tech-chip">Next.js</span>
-                <span class="tech-chip">React 19</span>
-                <span class="tech-chip">TypeScript</span>
-                <span class="tech-chip">Tailwind CSS</span>
-                <span class="tech-chip">Prisma ORM</span>
-                <span class="tech-chip">Playwright</span>
-              </div>
-              <div class="project-links">
-                <a href="https://snappy-gifts-lh78s2g3g-bhuvans-projects-562d62e1.vercel.app" target="_blank" rel="noopener noreferrer" class="link-live-primary">Launch Live Site ↗</a>
-                <a href="https://github.com/bhuvi3773/Snappy_gifts" target="_blank" rel="noopener noreferrer" class="link-code-subtle">GitHub Repository ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 2. GoLive Classes (Live Web App) -->
-          <article class="project-card" data-category="fullstack">
-            <div class="project-meta-top">
-              <span class="project-index">02 / FULL-STACK LMS & VIDEO STREAMING</span>
-              <span class="project-category-tag">Live on Vercel</span>
-            </div>
-
-            <h3 class="project-title">GoLive — Online Learning & Video Streaming Platform</h3>
-            <p class="project-summary">
-              Multi-tenant Learning Management System engineered for live technical education. Features strict role-based access control (Students, Instructors, Administrators), asynchronous video uploads using presigned URLs, curriculum progress tracking, and automated Playwright E2E test suites.
-            </p>
-
-            <!-- Starting Page Browser Frame with Real Screenshot -->
-            <div class="interface-frame">
-              <div class="interface-header">
-                <div class="browser-dots">
-                  <span class="browser-dot dot-red"></span>
-                  <span class="browser-dot dot-yellow"></span>
-                  <span class="browser-dot dot-green"></span>
-                </div>
-                <div class="interface-bar-content">
-                  <span>🔒</span>
-                  <a href="https://golive-gray.vercel.app" target="_blank" rel="noopener noreferrer">https://golive-gray.vercel.app</a>
-                </div>
-                <span class="interface-badge badge-live">● LIVE ON VERCEL</span>
-              </div>
-              <div class="preview-media-wrapper">
-                <img src="assets/preview-golive.png" alt="GoLive Classes Starting Page Live Overview" class="starting-page-img" loading="lazy">
-                <div class="preview-hover-overlay">
-                  <span class="overlay-caption">GoLive Online Academy • Live Deployed Platform</span>
-                  <a href="https://golive-gray.vercel.app" target="_blank" rel="noopener noreferrer" class="overlay-btn">
-                    Launch Live Web App ↗
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <ul class="engineering-spec-list">
-              <li>Architected role-isolated route middleware separating student classrooms, instructor studios, and admin portals.</li>
-              <li>Integrated AWS S3 presigned URLs and Cloudinary for reliable, low-latency video lecture delivery.</li>
-              <li>Designed relational schema models with Prisma ORM 5.22 covering user authentication, courses, enrollments, and lessons.</li>
-              <li>Built automated end-to-end regression testing pipelines with Playwright to validate critical user journeys.</li>
-            </ul>
-
-            <div class="project-footer">
-              <div class="tag-list">
-                <span class="tech-chip">Next.js 16</span>
-                <span class="tech-chip">React 19</span>
-                <span class="tech-chip">TypeScript</span>
-                <span class="tech-chip">Prisma ORM</span>
-                <span class="tech-chip">PostgreSQL</span>
-                <span class="tech-chip">Tailwind CSS v4</span>
-                <span class="tech-chip">Playwright</span>
-              </div>
-              <div class="project-links">
-                <a href="https://golive-gray.vercel.app" target="_blank" rel="noopener noreferrer" class="link-live-primary">Launch Live Site ↗</a>
-                <a href="https://github.com/bhuvi3773/golive_classes" target="_blank" rel="noopener noreferrer" class="link-code-subtle">GitHub Repository ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 3. Fetal Health Monitoring (Live AI Project Overview) -->
-          <article class="project-card" data-category="aiml">
-            <div class="project-meta-top">
-              <span class="project-index">03 / DEEP LEARNING & HEALTHCARE AI</span>
-              <span class="project-category-tag">Live AI Diagnostic Console</span>
-            </div>
-
-            <h3 class="project-title">Fetal Health Diagnostic System — Ultrasound Classification Pipeline</h3>
-            <p class="project-summary">
-              Clinical deep learning diagnostic system applying transfer learning with ResNet50 and MobileNet architectures to classify ultrasound scans and cardiotocography (CTG) telemetry into risk tiers (Normal, Mild Risk, Severe Risk). Integrated with OpenCV image preprocessing and dual Flask/Tkinter inference interfaces.
-            </p>
-
-            <!-- Starting View Diagnostic Console Mockup Frame -->
-            <div class="interface-frame">
-              <div class="interface-header">
-                <div class="browser-dots">
-                  <span class="browser-dot dot-red"></span>
-                  <span class="browser-dot dot-yellow"></span>
-                  <span class="browser-dot dot-green"></span>
-                </div>
-                <div class="interface-bar-content">
-                  <span>🔬</span>
-                  <a href="https://github.com/bhuvi3773/Fetall_Health_Monitoring" target="_blank" rel="noopener noreferrer">Clinical Diagnostic Console • Flask REST API & PyTorch/TensorFlow</a>
-                </div>
-                <span class="interface-badge badge-ai">● LIVE AI OVERVIEW</span>
-              </div>
-              <div class="preview-media-wrapper">
-                <img src="assets/preview-fetal-health.png" alt="Fetal Health Diagnostic Console Live Overview" class="starting-page-img" loading="lazy">
-                <div class="preview-hover-overlay">
-                  <span class="overlay-caption">Fetal Health Diagnostic Console • ResNet-50 & CTG Telemetry</span>
-                  <a href="https://github.com/bhuvi3773/Fetall_Health_Monitoring" target="_blank" rel="noopener noreferrer" class="overlay-btn">
-                    Inspect Architecture & Code ↗
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <ul class="engineering-spec-list">
-              <li>Fine-tuned deep convolutional networks (ResNet50 / MobileNet) on 2,126 ultrasound and CTG samples for 3-class risk stratification.</li>
-              <li>Engineered an OpenCV preprocessing pipeline normalizing 8-bit scans to 224×224 tensor representations with data augmentation.</li>
-              <li>Constructed a Flask web portal delivering real-time probability distributions, baseline fetal heart rate analysis, and clinical guidance.</li>
-              <li>Packaged an offline desktop GUI using Tkinter for standalone hospital workstation evaluation.</li>
-            </ul>
-
-            <div class="project-footer">
-              <div class="tag-list">
-                <span class="tech-chip">Python 3.10</span>
-                <span class="tech-chip">TensorFlow / Keras</span>
-                <span class="tech-chip">ResNet-50</span>
-                <span class="tech-chip">MobileNet</span>
-                <span class="tech-chip">OpenCV</span>
-                <span class="tech-chip">Flask</span>
-                <span class="tech-chip">NumPy</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/bhuvi3773/Fetall_Health_Monitoring" target="_blank" rel="noopener noreferrer" class="link-live-primary">View GitHub & Demo ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 4. Market Sentiment & Trader Analytics (Data Analytics Project) -->
-          <article class="project-card" data-category="aiml">
-            <div class="project-meta-top">
-              <span class="project-index">04 / QUANTITATIVE DATA ANALYTICS</span>
-              <span class="project-category-tag">Statistical Modeling</span>
-            </div>
-
-            <h3 class="project-title">Market Sentiment & Trader Performance Quantitative Analytics</h3>
-            <p class="project-summary">
-              Exploratory data analytics and statistical modeling correlating retail trader performance against daily market sentiment (Fear & Greed Index). Engineered temporal merging across disparate time-series schemas, evaluated PnL distributions during market extremes, and compiled an analytical report.
-            </p>
-
-            <ul class="engineering-spec-list">
-              <li>Cleaned and standardized 10,000+ trade transaction records against daily sentiment indices with timestamp reconciliation.</li>
-              <li>Generated correlation matrices and statistical distribution plots using Seaborn and Matplotlib to analyze win-rate variances.</li>
-              <li>Synthesized key conclusions and trading psychology trends into an executive analytical findings document.</li>
-            </ul>
-
-            <div class="project-footer">
-              <div class="tag-list">
-                <span class="tech-chip">Python</span>
-                <span class="tech-chip">Pandas</span>
-                <span class="tech-chip">NumPy</span>
-                <span class="tech-chip">Seaborn</span>
-                <span class="tech-chip">Matplotlib</span>
-                <span class="tech-chip">Time-Series</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/bhuvi3773/ds_VenkataBhuvan" target="_blank" rel="noopener noreferrer" class="link-live-primary">Inspect Notebook & Report ↗</a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </section>
-
-      <!-- Web Templates Designed Section (Requested by User) -->
-      <section id="templates" class="templates-section" aria-labelledby="templates-heading">
-        <div class="section-header">
-          <div>
-            <span class="section-eyebrow">PRODUCTION DESIGNS</span>
-            <h2 id="templates-heading" class="section-title">Web Templates <em>Designed & Built</em></h2>
-          </div>
-          <p style="color: var(--muted); font-size: 0.9375rem; max-width: 480px;">
-            High-conversion web templates with responsive layouts, instant search indexing, and real-time state management.
+          <p class="lead hero-statement" data-rise style="--i:1">
+            Full-stack software engineer at OneBridge Infotech building Next.js web applications, e-commerce platforms, and applied deep learning systems.
           </p>
-        </div>
 
-        <div class="templates-grid">
-
-          <!-- Template 1: Hawthorn Bookstore -->
-          <article class="template-card">
-            <div class="template-browser-bar">
-              <div class="browser-dots">
-                <span class="browser-dot dot-red"></span>
-                <span class="browser-dot dot-yellow"></span>
-                <span class="browser-dot dot-green"></span>
-              </div>
-              <span class="template-url">bookstore-ecommerce-eight.vercel.app</span>
-              <span class="interface-badge badge-live">● LIVE</span>
-            </div>
-            <div class="template-preview-wrapper">
-              <img src="assets/preview-bookstore.png" alt="Hawthorn Bookstore Starting Page" class="template-img" loading="lazy">
-            </div>
-            <div class="template-content">
-              <span class="template-type">E-Commerce Template</span>
-              <h3 class="template-title">Hawthorn Bookstore</h3>
-              <p class="template-desc">
-                Curated literary bookstore template featuring instant search indexing, genre filtering tabs, interactive book detail modals, and dynamic shopping cart state drawer.
-              </p>
-              <div class="template-chips">
-                <span class="tech-chip">React</span>
-                <span class="tech-chip">TypeScript</span>
-                <span class="tech-chip">Vite</span>
-                <span class="tech-chip">Tailwind CSS</span>
-              </div>
-              <div class="template-actions">
-                <a href="https://bookstore-ecommerce-eight.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-template-live">Visit Live Site ↗</a>
-                <a href="https://github.com/bhuvi3773/Bookstore_Ecommerce" target="_blank" rel="noopener noreferrer" class="btn-template-code">GitHub Repo ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Template 2: DTDC Express Logistics -->
-          <article class="template-card">
-            <div class="template-browser-bar">
-              <div class="browser-dots">
-                <span class="browser-dot dot-red"></span>
-                <span class="browser-dot dot-yellow"></span>
-                <span class="browser-dot dot-green"></span>
-              </div>
-              <span class="template-url">dtdc-courier / bookcourier-engine</span>
-              <span class="interface-badge badge-live">● TEMPLATE</span>
-            </div>
-            <div class="template-preview-wrapper">
-              <img src="assets/preview-dtdc.png" alt="DTDC Express Courier Starting Page" class="template-img" loading="lazy">
-            </div>
-            <div class="template-content">
-              <span class="template-type">Logistics & Courier Template</span>
-              <h3 class="template-title">DTDC Express & Logistics</h3>
-              <p class="template-desc">
-                Hyperlocal & nationwide parcel courier booking template with consignment tracking search, dynamic freight rate calculator, and pincode serviceability checker.
-              </p>
-              <div class="template-chips">
-                <span class="tech-chip">Next.js 15</span>
-                <span class="tech-chip">TypeScript</span>
-                <span class="tech-chip">Tailwind CSS</span>
-                <span class="tech-chip">Express 5 API</span>
-              </div>
-              <div class="template-actions">
-                <a href="https://github.com/bhuvi3773/DTDC_Courier" target="_blank" rel="noopener noreferrer" class="btn-template-live">Inspect Codebase ↗</a>
-                <a href="https://github.com/bhuvi3773/DTDC_Courier" target="_blank" rel="noopener noreferrer" class="btn-template-code">Source Code ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Template 3: Aura Aesthetics Cosmetics Clinic -->
-          <article class="template-card">
-            <div class="template-browser-bar">
-              <div class="browser-dots">
-                <span class="browser-dot dot-red"></span>
-                <span class="browser-dot dot-yellow"></span>
-                <span class="browser-dot dot-green"></span>
-              </div>
-              <span class="template-url">cosmetics-clinic-website.vercel.app</span>
-              <span class="interface-badge badge-live">● LIVE</span>
-            </div>
-            <div class="template-preview-wrapper">
-              <img src="assets/preview-cosmetics.png" alt="Aura Aesthetics Cosmetics Clinic Starting Page" class="template-img" loading="lazy">
-            </div>
-            <div class="template-content">
-              <span class="template-type">Healthcare & Clinic Template</span>
-              <h3 class="template-title">Aura Aesthetics Cosmetics</h3>
-              <p class="template-desc">
-                Premium medical aesthetics and dermatology clinic template featuring treatment procedure showcases, specialist doctor profiles, and consultation scheduling forms.
-              </p>
-              <div class="template-chips">
-                <span class="tech-chip">HTML5 / CSS3</span>
-                <span class="tech-chip">JavaScript</span>
-                <span class="tech-chip">Responsive Grid</span>
-                <span class="tech-chip">Vercel</span>
-              </div>
-              <div class="template-actions">
-                <a href="https://cosmetics-clinic-website.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-template-live">Visit Live Site ↗</a>
-                <a href="https://github.com/bhuvi3773/cosmetics-clinic-website" target="_blank" rel="noopener noreferrer" class="btn-template-code">GitHub Repo ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Template 4: Setu Relocation Packers & Movers -->
-          <article class="template-card">
-            <div class="template-browser-bar">
-              <div class="browser-dots">
-                <span class="browser-dot dot-red"></span>
-                <span class="browser-dot dot-yellow"></span>
-                <span class="browser-dot dot-green"></span>
-              </div>
-              <span class="template-url">packers-movers-tan.vercel.app</span>
-              <span class="interface-badge badge-live">● LIVE</span>
-            </div>
-            <div class="template-preview-wrapper">
-              <img src="assets/preview-packers.png" alt="Setu Relocation Packers and Movers Starting Page" class="template-img" loading="lazy">
-            </div>
-            <div class="template-content">
-              <span class="template-type">Service Booking Template</span>
-              <h3 class="template-title">Setu Relocation Movers</h3>
-              <p class="template-desc">
-                Intercity household relocation template with instant moving cost estimator, distance-and-volume pricing algorithms, and date reservation forms.
-              </p>
-              <div class="template-chips">
-                <span class="tech-chip">Next.js</span>
-                <span class="tech-chip">TypeScript</span>
-                <span class="tech-chip">Tailwind CSS</span>
-                <span class="tech-chip">Vercel</span>
-              </div>
-              <div class="template-actions">
-                <a href="https://packers-movers-tan.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-template-live">Visit Live Site ↗</a>
-                <a href="https://github.com/bhuvi3773/Packers_Movers" target="_blank" rel="noopener noreferrer" class="btn-template-code">GitHub Repo ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Template 5: Wanderlust Travel Agency -->
-          <article class="template-card">
-            <div class="template-browser-bar">
-              <div class="browser-dots">
-                <span class="browser-dot dot-red"></span>
-                <span class="browser-dot dot-yellow"></span>
-                <span class="browser-dot dot-green"></span>
-              </div>
-              <span class="template-url">travel-agency-eight.vercel.app</span>
-              <span class="interface-badge badge-live">● LIVE</span>
-            </div>
-            <div class="template-preview-wrapper">
-              <img src="assets/preview-travel.png" alt="Wanderlust Travel Agency Starting Page" class="template-img" loading="lazy">
-            </div>
-            <div class="template-content">
-              <span class="template-type">Travel & Hospitality Template</span>
-              <h3 class="template-title">Wanderlust Travel Agency</h3>
-              <p class="template-desc">
-                Curated travel agency template showcasing international destination itineraries, holiday package pricing tiers, and direct tour booking inquiry flows.
-              </p>
-              <div class="template-chips">
-                <span class="tech-chip">HTML5 / CSS3</span>
-                <span class="tech-chip">JavaScript</span>
-                <span class="tech-chip">Responsive UI</span>
-                <span class="tech-chip">Vercel</span>
-              </div>
-              <div class="template-actions">
-                <a href="https://travel-agency-eight.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-template-live">Visit Live Site ↗</a>
-                <a href="https://github.com/bhuvi3773/Travel_agency" target="_blank" rel="noopener noreferrer" class="btn-template-code">GitHub Repo ↗</a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </section>
-
-      <!-- Engineering Disciplines Section -->
-      <section id="disciplines" aria-labelledby="disciplines-heading" style="margin-top: 6rem;">
-        <div class="section-header">
-          <div>
-            <span class="section-eyebrow">CORE COMPETENCIES</span>
-            <h2 id="disciplines-heading" class="section-title">Technical <em>Specialties & Tooling</em></h2>
+          <div class="hero-actions" data-rise style="--i:2">
+            <a href="#work" class="button hero-btn">
+              <span>Explore work</span>
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="resume.html" class="link hero-text-link">Resume</a>
+            <a href="https://github.com/bhuvi3773" target="_blank" rel="noopener noreferrer" class="link hero-text-link">GitHub</a>
+            <a href="https://linkedin.com/in/venkat-bhuvan-lolla-019148276" target="_blank" rel="noopener noreferrer" class="link hero-text-link">LinkedIn</a>
           </div>
         </div>
 
-        <div class="disciplines-grid">
-          <!-- 1. Full-Stack Engineering -->
-          <div class="discipline-card">
-            <div class="discipline-icon-box">⚡</div>
-            <h3 class="discipline-title">Full-Stack Development</h3>
-            <p class="discipline-desc">
-              Building scalable web applications using Next.js App Router, React 19, TypeScript, and Node.js. Designing robust REST APIs and relational database architectures with Prisma ORM and PostgreSQL.
-            </p>
-            <div class="skill-pills">
-              <span class="skill-pill">Next.js 15/16</span>
-              <span class="skill-pill">React 19</span>
-              <span class="skill-pill">TypeScript</span>
-              <span class="skill-pill">PostgreSQL</span>
-              <span class="skill-pill">Prisma ORM</span>
-              <span class="skill-pill">Node.js</span>
-              <span class="skill-pill">Tailwind CSS</span>
-              <span class="skill-pill">Playwright</span>
+        <div class="hero-portrait-col">
+          <figure class="portrait-figure" data-open>
+            <img src="assets/profile-bhuvan.jpg" alt="Portrait of Venkata Bhuvan Lolla" width="380" height="380" class="portrait-img" fetchpriority="high">
+          </figure>
+          <dl class="hero-facts nums" data-rise style="--i:3">
+            <div class="fact-row">
+              <dt class="muted">Degree</dt>
+              <dd>B.Tech CSE (AIML), 2025</dd>
+            </div>
+            <div class="fact-row">
+              <dt class="muted">Academic score</dt>
+              <dd>7.75 CGPA</dd>
+            </div>
+            <div class="fact-row">
+              <dt class="muted">Internships</dt>
+              <dd>3 engineering roles</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Scroll Scene 1: Flagship Systems Stage -->
+    <section id="work" class="scene work-scene" data-scene="exhibit-stage" data-options='{"hold": 3}' aria-labelledby="work-heading">
+      <div class="scene-stage wrap">
+        <div class="work-stage-grid grid">
+
+          <!-- Left Column: Active System Details & Controls -->
+          <div class="work-info-col">
+            <div class="work-header-row">
+              <h2 id="work-heading" class="head" data-lines>Flagship systems</h2>
+              <span class="stage-counter nums" id="stageCounter" aria-live="polite">1 of 4</span>
+            </div>
+
+            <!-- Interactive Project Selector -->
+            <div class="exhibit-tabs" role="tablist" aria-label="Select flagship project">
+              <button class="exhibit-tab is-active" role="tab" aria-selected="true" data-step="0" type="button">Snappy Gifts</button>
+              <button class="exhibit-tab" role="tab" aria-selected="false" data-step="1" type="button">GoLive</button>
+              <button class="exhibit-tab" role="tab" aria-selected="false" data-step="2" type="button">Fetal Health</button>
+              <button class="exhibit-tab" role="tab" aria-selected="false" data-step="3" type="button">Market EDA</button>
+            </div>
+
+            <!-- Synchronized Detail Cards -->
+            <div class="exhibit-details-stack" id="exhibitDetails">
+
+              <article class="exhibit-detail is-active" data-step="0">
+                <h3 class="lead exhibit-title">Snappy Gifts Storefront</h3>
+                <p class="exhibit-summary">
+                  Full-featured e-commerce platform offering 24K gold laser-engraved keepsakes, luxury hampers, and live personalization previews built on Next.js App Router, React 19, and Prisma ORM.
+                </p>
+                <ul class="spec-list">
+                  <li>Live preview rendering for custom names and inscriptions before checkout.</li>
+                  <li>Persistent shopping cart state managing product variants and pricing.</li>
+                  <li>Automated Playwright regression suite covering storefront journeys.</li>
+                </ul>
+                <p class="exhibit-stack muted">Next.js, React 19, TypeScript, Prisma ORM, Playwright</p>
+                <div class="exhibit-links">
+                  <a href="https://snappy-gifts-lh78s2g3g-bhuvans-projects-562d62e1.vercel.app" target="_blank" rel="noopener noreferrer" class="button">Launch live app</a>
+                  <a href="https://github.com/bhuvi3773/Snappy_gifts" target="_blank" rel="noopener noreferrer" class="link">View repository</a>
+                </div>
+              </article>
+
+              <article class="exhibit-detail" data-step="1">
+                <h3 class="lead exhibit-title">GoLive Learning Platform</h3>
+                <p class="exhibit-summary">
+                  Multi-tenant video learning management system enforcing role-isolated flows for students, instructors, and administrators with presigned S3 and Cloudinary lesson delivery.
+                </p>
+                <ul class="spec-list">
+                  <li>Middleware route protection separating student, instructor, and admin panels.</li>
+                  <li>Presigned S3 URLs and Cloudinary video playback with lesson tracking.</li>
+                  <li>Relational PostgreSQL schema modeled with Prisma ORM 5.22.</li>
+                </ul>
+                <p class="exhibit-stack muted">Next.js 16, React 19, TypeScript, PostgreSQL, Prisma ORM</p>
+                <div class="exhibit-links">
+                  <a href="https://golive-gray.vercel.app" target="_blank" rel="noopener noreferrer" class="button">Launch live app</a>
+                  <a href="https://github.com/bhuvi3773/golive_classes" target="_blank" rel="noopener noreferrer" class="link">View repository</a>
+                </div>
+              </article>
+
+              <article class="exhibit-detail" data-step="2">
+                <h3 class="lead exhibit-title">Fetal Health Diagnostic System</h3>
+                <p class="exhibit-summary">
+                  Clinical computer vision pipeline using ResNet-50 and MobileNet transfer learning to classify fetal ultrasound scans into Normal, Mild Risk, and Severe Risk tiers.
+                </p>
+                <ul class="spec-list">
+                  <li>OpenCV preprocessing pipeline normalizing 224 by 224 ultrasound tensors.</li>
+                  <li>Flask web portal returning real-time risk class predictions and medical guidance.</li>
+                  <li>Standalone desktop evaluation tool built with Python and Tkinter.</li>
+                </ul>
+                <p class="exhibit-stack muted">Python, TensorFlow, ResNet-50, MobileNet, OpenCV, Flask</p>
+                <div class="exhibit-links">
+                  <a href="https://github.com/bhuvi3773/Fetall_Health_Monitoring" target="_blank" rel="noopener noreferrer" class="button">Inspect code</a>
+                </div>
+              </article>
+
+              <article class="exhibit-detail" data-step="3">
+                <h3 class="lead exhibit-title">Market Sentiment Analytics</h3>
+                <p class="exhibit-summary">
+                  Exploratory data analysis and statistical modeling correlating over 10,000 retail trader transactions against daily Fear and Greed Index market sentiment records.
+                </p>
+                <ul class="spec-list">
+                  <li>Aligned time-series schemas and standardized UTC timestamps across datasets.</li>
+                  <li>Computed PnL distributions and trading volume across extreme sentiment regimes.</li>
+                  <li>Compiled statistical visualizations and methodology into an analytical report.</li>
+                </ul>
+                <p class="exhibit-stack muted">Python, Pandas, NumPy, Seaborn, Matplotlib</p>
+                <div class="exhibit-links">
+                  <a href="https://github.com/bhuvi3773/ds_VenkataBhuvan" target="_blank" rel="noopener noreferrer" class="button">Inspect notebook</a>
+                </div>
+              </article>
+
             </div>
           </div>
 
-          <!-- 2. Applied AI & Deep Learning -->
-          <div class="discipline-card">
-            <div class="discipline-icon-box">🧠</div>
-            <h3 class="discipline-title">Applied AI & Computer Vision</h3>
-            <p class="discipline-desc">
-              Training and fine-tuning convolutional neural networks (ResNet-50, MobileNet) for medical diagnostic imaging and classification. Deploying models through lightweight Flask and Python microservices.
-            </p>
-            <div class="skill-pills">
-              <span class="skill-pill">TensorFlow</span>
-              <span class="skill-pill">Keras</span>
-              <span class="skill-pill">ResNet-50</span>
-              <span class="skill-pill">MobileNet</span>
-              <span class="skill-pill">OpenCV</span>
-              <span class="skill-pill">Transfer Learning</span>
-              <span class="skill-pill">Scikit-Learn</span>
-              <span class="skill-pill">Python</span>
+          <!-- Right Column: Lit Starting-Page Visual Exhibits -->
+          <div class="work-media-col">
+            <div class="exhibit-viewport">
+
+              <figure class="exhibit-media is-active" data-step="0" data-ui>
+                <div class="exhibit-chrome">
+                  <span class="small muted">snappy-gifts-lh78s2g3g-bhuvans-projects-562d62e1.vercel.app</span>
+                  <span class="small muted">Live site</span>
+                </div>
+                <div class="exhibit-frame">
+                  <img src="assets/preview-snappy.png" alt="Snappy Gifts live storefront starting page" width="1280" height="820">
+                </div>
+                <figcaption class="mobile-exhibit-caption small muted">Snappy Gifts storefront starting page</figcaption>
+              </figure>
+
+              <figure class="exhibit-media" data-step="1" data-ui>
+                <div class="exhibit-chrome">
+                  <span class="small muted">golive-gray.vercel.app</span>
+                  <span class="small muted">Live site</span>
+                </div>
+                <div class="exhibit-frame">
+                  <img src="assets/preview-golive.png" alt="GoLive academy live starting page" width="1280" height="800">
+                </div>
+                <figcaption class="mobile-exhibit-caption small muted">GoLive LMS starting page</figcaption>
+              </figure>
+
+              <figure class="exhibit-media" data-step="2" data-ui>
+                <div class="exhibit-chrome">
+                  <span class="small muted">Flask Inference Portal</span>
+                  <span class="small muted">Live recording</span>
+                </div>
+                <div class="exhibit-frame">
+                  <video src="assets/fetal-health-demo.mp4" poster="assets/preview-fetal-health.png" autoplay loop muted playsinline preload="auto" width="1280" height="720" aria-label="Fetal Health Monitoring web application demonstration"></video>
+                </div>
+                <figcaption class="mobile-exhibit-caption small muted">Fetal Health Flask web application demo</figcaption>
+              </figure>
+
+              <figure class="exhibit-media" data-step="3" data-ui>
+                <div class="exhibit-chrome">
+                  <span class="small muted">ds_VenkataBhuvan/outputs</span>
+                  <span class="small muted">Pandas EDA</span>
+                </div>
+                <div class="exhibit-frame exhibit-frame-chart">
+                  <img src="assets/avg_pnl_by_sentiment.png" alt="Average trade profitability by market sentiment chart" width="1000" height="600">
+                </div>
+                <figcaption class="mobile-exhibit-caption small muted">Average closed PnL across market sentiment regimes</figcaption>
+              </figure>
+
             </div>
           </div>
 
-          <!-- 3. Quantitative Data Analytics -->
-          <div class="discipline-card">
-            <div class="discipline-icon-box">📊</div>
-            <h3 class="discipline-title">Data Analytics & Modeling</h3>
-            <p class="discipline-desc">
-              Performing exploratory data analysis, time-series alignment, and hypothesis testing on financial and market sentiment datasets using Pandas, NumPy, Seaborn, and Matplotlib.
-            </p>
-            <div class="skill-pills">
-              <span class="skill-pill">Pandas</span>
-              <span class="skill-pill">NumPy</span>
-              <span class="skill-pill">Seaborn</span>
-              <span class="skill-pill">Matplotlib</span>
-              <span class="skill-pill">Exploratory EDA</span>
-              <span class="skill-pill">Statistical Modeling</span>
-              <span class="skill-pill">Feature Selection</span>
-            </div>
-          </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- Work Experience Section -->
-      <section id="experience" aria-labelledby="experience-heading" style="margin-top: 6rem;">
-        <div class="section-header">
-          <div>
-            <span class="section-eyebrow">BACKGROUND & TRACK RECORD</span>
-            <h2 id="experience-heading" class="section-title">Industry <em>Experience</em></h2>
-          </div>
-        </div>
-
-        <div class="timeline">
-          <!-- 1. OneBridge Infotech -->
-          <div class="timeline-item">
-            <div class="timeline-node"></div>
-            <div class="timeline-period">Nov 2025 – Present • Internship</div>
-            <div class="timeline-role">Full Stack Developer Intern</div>
-            <div class="timeline-company">OneBridge Infotech • Remote</div>
-            <ul class="timeline-bullets">
-              <li>Developing scalable frontend interfaces and backend API routes in Next.js, React 19, and TypeScript.</li>
-              <li>Implementing relational data schemas and queries using Prisma ORM with PostgreSQL.</li>
-              <li>Writing automated Playwright end-to-end integration tests to safeguard critical application paths.</li>
-            </ul>
-          </div>
-
-          <!-- 2. Codegyan IT Solutions -->
-          <div class="timeline-item">
-            <div class="timeline-node"></div>
-            <div class="timeline-period">Apr 2024 – Jun 2024 • Internship</div>
-            <div class="timeline-role">Machine Learning Intern</div>
-            <div class="timeline-company">Codegyan IT Solutions • Hyderabad, India</div>
-            <ul class="timeline-bullets">
-              <li>Developed supervised predictive regression pipelines using Scikit-Learn and Pandas.</li>
-              <li>Engineered feature transformation routines, label encoders, and correlation-based feature filtering.</li>
-              <li>Validated model convergence across train/test splits, evaluating R² variance and Mean Absolute Error.</li>
-            </ul>
-          </div>
-
-          <!-- 3. EduSkills / AICTE -->
-          <div class="timeline-item">
-            <div class="timeline-node"></div>
-            <div class="timeline-period">Jan 2024 – Mar 2024 • Virtual Internship</div>
-            <div class="timeline-role">AI-ML Virtual Intern</div>
-            <div class="timeline-company">EduSkills Foundation (Supported by AICTE) • Remote</div>
-            <ul class="timeline-bullets">
-              <li>Completed intensive coursework and hands-on lab projects in neural networks and computer vision.</li>
-              <li>Implemented computer vision pipelines utilizing OpenCV for image processing and edge detection.</li>
-              <li>Collaborated on real-world dataset preprocessing, augmentation, and model benchmarking.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- Education Section -->
-      <section id="education" aria-labelledby="education-heading" style="margin-top: 5rem;">
-        <div class="section-header">
-          <div>
-            <span class="section-eyebrow">ACADEMIC FOUNDATION</span>
-            <h2 id="education-heading" class="section-title">Education & <em>Certifications</em></h2>
-          </div>
-        </div>
-
-        <div class="disciplines-grid">
-          <div class="discipline-card">
-            <div class="discipline-icon-box">🎓</div>
-            <div class="timeline-period">2021 – 2025 • Graduating June 2025</div>
-            <h3 class="discipline-title">B.Tech in Computer Science (AIML)</h3>
-            <p class="discipline-desc">
-              Potti Sriramulu Chalavadi Mallikarjuna Rao College of Engineering and Technology, Vijayawada.
-            </p>
-            <p style="font-family: var(--font-mono); font-size: 0.875rem; color: var(--accent); margin-top: 0.5rem;">
-              CGPA: 7.75 / 10.0
-            </p>
-          </div>
-
-          <div class="discipline-card">
-            <div class="discipline-icon-box">📜</div>
-            <div class="timeline-period">Industry Credentials</div>
-            <h3 class="discipline-title">Key Certifications</h3>
-            <ul style="list-style: none; font-size: 0.875rem; color: var(--muted); line-height: 1.8; margin-top: 0.5rem;">
-              <li>• AWS Academy Cloud Foundations</li>
-              <li>• Oracle Cloud Infrastructure 2024 AI Certified</li>
-              <li>• Certified Python Programmer (AICTE / EduSkills)</li>
-            </ul>
-          </div>
-
-          <div class="discipline-card">
-            <div class="discipline-icon-box">⚙️</div>
-            <div class="timeline-period">Technical Proficiencies</div>
-            <h3 class="discipline-title">Environment & Tools</h3>
-            <div class="skill-pills" style="margin-top: 0.75rem;">
-              <span class="skill-pill">Git & GitHub</span>
-              <span class="skill-pill">Docker</span>
-              <span class="skill-pill">Vercel CI/CD</span>
-              <span class="skill-pill">Postman</span>
-              <span class="skill-pill">VS Code</span>
-              <span class="skill-pill">Jupyter</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Contact Footer Section -->
-      <section id="contact" class="contact-section" aria-labelledby="contact-heading">
-        <span class="section-eyebrow">LET'S CONNECT</span>
-        <h2 id="contact-heading" class="contact-headline">
-          Ready to build reliable software.<br>
-          <em>Open for SDE & Full-Stack roles.</em>
-        </h2>
-        <p class="contact-subtext">
-          Whether you're looking for an engineer to build production React/Next.js features or integrate deep learning pipelines, I'm ready to contribute from day one.
+    <!-- Ink-Fill Architectural Statement -->
+    <section class="statement-section wrap" aria-label="Engineering philosophy">
+      <div class="grid">
+        <p class="statement-text" data-fill>
+          Every interface starts as a clean relational schema, verified with automated end-to-end tests and shipped to live production URLs.
         </p>
+      </div>
+    </section>
 
-        <div class="contact-button-row">
-          <a href="mailto:lollavenkatbhuvan@gmail.com" class="btn-pill-primary">Email Me Directly ↗</a>
-          <button id="copyEmailBtn" class="btn-pill-secondary" type="button">
-            <span>Copy Email Address</span>
-            <span id="copyFeedback" style="display: none; color: #10B981; margin-left: 6px;">✓ Copied!</span>
-          </button>
-          <a href="https://linkedin.com/in/venkat-bhuvan-lolla-019148276" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary">LinkedIn ↗</a>
-          <a href="https://github.com/bhuvi3773" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary">GitHub Profile ↗</a>
-          <a href="resume.html" class="btn-pill-secondary">Printable Resume ↗</a>
+    <!-- Signature Scroll Scene 2: Web Templates Designed (Sideways Gallery) -->
+    <section id="templates" class="gallery templates-section" aria-labelledby="templates-heading">
+      <div class="gallery__stage">
+        <div class="wrap templates-header grid">
+          <div class="templates-header-stack">
+            <h2 id="templates-heading" class="head templates-title" data-lines>Web templates</h2>
+            <p class="templates-intro muted">
+              Responsive web templates designed and deployed for retail, logistics, healthcare, and hospitality domains.
+            </p>
+          </div>
         </div>
-      </section>
 
-      <!-- Footer Bar -->
-      <footer class="footer-bar">
-        <div>
-          <span>© 2026 Venkata Bhuvan Lolla. Built with HTML5, CSS3, & vanilla JavaScript. Zero framework bloat.</span>
-        </div>
-        <div class="footer-links">
-          <a href="https://github.com/bhuvi3773" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://linkedin.com/in/venkat-bhuvan-lolla-019148276" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="resume.html">Resume</a>
-          <a href="#main-content">Back to Top ↑</a>
-        </div>
-      </footer>
+        <ul class="gallery__track">
 
-    </div>
+          <li class="gallery__item">
+            <article class="template-exhibit" data-ui>
+              <div class="template-media-box">
+                <img src="assets/preview-bookstore.png" alt="Hawthorn Bookstore live website starting page" width="1280" height="800" loading="lazy">
+              </div>
+              <div class="template-meta">
+                <h3 class="lead template-name">Hawthorn Bookstore</h3>
+                <p class="muted template-summary">Literary catalog with instant indexing, genre filters, and persistent cart drawer.</p>
+                <div class="template-actions">
+                  <a href="https://bookstore-ecommerce-eight.vercel.app" target="_blank" rel="noopener noreferrer" class="link">Visit live site</a>
+                  <a href="https://github.com/bhuvi3773/Bookstore_Ecommerce" target="_blank" rel="noopener noreferrer" class="link muted">Source</a>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li class="gallery__item">
+            <article class="template-exhibit" data-ui>
+              <div class="template-media-box">
+                <img src="assets/preview-dtdc.png" alt="DTDC Express Logistics web template starting page" width="1280" height="800" loading="lazy">
+              </div>
+              <div class="template-meta">
+                <h3 class="lead template-name">DTDC Express Logistics</h3>
+                <p class="muted template-summary">Consignment tracking interface, freight calculator, and pincode lookup.</p>
+                <div class="template-actions">
+                  <a href="https://github.com/bhuvi3773/DTDC_Courier" target="_blank" rel="noopener noreferrer" class="link">Inspect codebase</a>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li class="gallery__item">
+            <article class="template-exhibit" data-ui>
+              <div class="template-media-box">
+                <img src="assets/preview-cosmetics.png" alt="Aura Aesthetics Cosmetics Clinic live website starting page" width="1280" height="800" loading="lazy">
+              </div>
+              <div class="template-meta">
+                <h3 class="lead template-name">Aura Aesthetics Clinic</h3>
+                <p class="muted template-summary">Dermatology procedure directory, specialist profiles, and appointment booking.</p>
+                <div class="template-actions">
+                  <a href="https://cosmetics-clinic-website.vercel.app" target="_blank" rel="noopener noreferrer" class="link">Visit live site</a>
+                  <a href="https://github.com/bhuvi3773/cosmetics-clinic-website" target="_blank" rel="noopener noreferrer" class="link muted">Source</a>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li class="gallery__item">
+            <article class="template-exhibit" data-ui>
+              <div class="template-media-box">
+                <img src="assets/preview-packers.png" alt="Setu Relocation Movers live website starting page" width="1280" height="800" loading="lazy">
+              </div>
+              <div class="template-meta">
+                <h3 class="lead template-name">Setu Relocation Movers</h3>
+                <p class="muted template-summary">Intercity moving cost estimator built on distance and home inventory volume.</p>
+                <div class="template-actions">
+                  <a href="https://packers-movers-tan.vercel.app" target="_blank" rel="noopener noreferrer" class="link">Visit live site</a>
+                  <a href="https://github.com/bhuvi3773/Packers_Movers" target="_blank" rel="noopener noreferrer" class="link muted">Source</a>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li class="gallery__item">
+            <article class="template-exhibit" data-ui>
+              <div class="template-media-box">
+                <img src="assets/preview-travel.png" alt="Wanderlust Travel Agency live website starting page" width="1280" height="800" loading="lazy">
+              </div>
+              <div class="template-meta">
+                <h3 class="lead template-name">Wanderlust Travel Agency</h3>
+                <p class="muted template-summary">International holiday itineraries, package tiers, and direct tour inquiries.</p>
+                <div class="template-actions">
+                  <a href="https://travel-agency-eight.vercel.app" target="_blank" rel="noopener noreferrer" class="link">Visit live site</a>
+                  <a href="https://github.com/bhuvi3773/Travel_agency" target="_blank" rel="noopener noreferrer" class="link muted">Source</a>
+                </div>
+              </div>
+            </article>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experience & Capabilities (Pinned Story Title Split) -->
+    <section id="experience" class="story-section wrap" aria-labelledby="experience-heading">
+      <div class="story grid">
+        <div class="story__title">
+          <h2 id="experience-heading" class="head" data-lines>Experience</h2>
+          <p class="muted story-sub">
+            Three industry internships across full-stack web engineering, applied machine learning, and computer vision, backed by a 2025 B.Tech in CSE (AIML).
+          </p>
+          <a href="resume.html" class="link story-resume-link">Open printable resume</a>
+        </div>
+
+        <div class="story__body">
+          <div class="role-list" data-stagger-group>
+
+            <article class="role-block" data-reveal>
+              <div class="role-head">
+                <h3 class="lead">Full Stack Developer Intern</h3>
+                <span class="muted nums">2026 to Present</span>
+              </div>
+              <p class="muted role-org">OneBridge Infotech</p>
+              <ul class="spec-list">
+                <li>Developing full-stack features for Snappy Gifts (B2C/B2B e-commerce) with React 19, TypeScript, Next.js, PostgreSQL, and Prisma.</li>
+                <li>Leading a phased migration from a Vite SPA to Next.js App Router with SSR and SEO metadata using typecheck, lint, test, and build gates.</li>
+              </ul>
+            </article>
+
+            <article class="role-block" data-reveal>
+              <div class="role-head">
+                <h3 class="lead">Deep Learning Intern</h3>
+                <span class="muted nums">Jun 2024 to Jul 2024</span>
+              </div>
+              <p class="muted role-org">SkillDzire</p>
+              <ul class="spec-list">
+                <li>Built a YOLOv3 traffic sign detection pipeline with real-time inference on images and video feeds.</li>
+              </ul>
+            </article>
+
+            <article class="role-block" data-reveal>
+              <div class="role-head">
+                <h3 class="lead">Machine Learning Intern</h3>
+                <span class="muted nums">May 2023 to Jul 2023</span>
+              </div>
+              <p class="muted role-org">Codegyan IT Solutions</p>
+              <ul class="spec-list">
+                <li>Built a Random Forest property price prediction model with feature selection and hyperparameter tuning.</li>
+              </ul>
+            </article>
+
+          </div>
+
+          <!-- Technical Specialties & Education -->
+          <div class="capabilities-grid" data-stagger-group>
+            <article class="cap-block" data-reveal>
+              <h3 class="lead">Full-Stack Web Systems</h3>
+              <p class="muted">Next.js App Router, React 19, TypeScript, Node.js, PostgreSQL, Prisma ORM, Tailwind CSS, Playwright.</p>
+            </article>
+
+            <article class="cap-block" data-reveal>
+              <h3 class="lead">Applied AI and Analytics</h3>
+              <p class="muted">Python, TensorFlow, Keras, YOLOv3, ResNet50, MobileNet, Scikit-Learn, Pandas, NumPy, Flask.</p>
+            </article>
+
+            <article class="cap-block" data-reveal>
+              <h3 class="lead">Education</h3>
+              <p class="muted">B.Tech, Computer Science &amp; Engineering (AIML), PSCMR College of Engineering, Vijayawada, 2021 to 2025. 7.75 CGPA.</p>
+            </article>
+
+            <article class="cap-block" data-reveal>
+              <h3 class="lead">Certifications &amp; Achievements</h3>
+              <p class="muted">Python Certification (HackerRank), Machine Learning &amp; Deep Learning Certificate (NPTEL), Smart India Hackathon Participant.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section wrap" aria-labelledby="contact-heading">
+      <div class="contact-grid grid">
+        <div class="contact-lead-col">
+          <h2 id="contact-heading" class="head" data-lines>Contact</h2>
+          <p class="lead contact-prompt">
+            Open to full-stack software engineering and applied AI roles. Write directly or inspect the codebase.
+          </p>
+
+          <div class="contact-actions" data-reveal>
+            <a href="mailto:lollavenkatbhuvan@gmail.com" class="button">Email Venkata</a>
+
+            <button id="copyEmailBtn" class="copy-btn" type="button">
+              <span class="copy-icon-wrap" aria-hidden="true">
+                <svg class="icon-copy" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <rect x="5" y="5" width="8" height="9" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M3 11V3H11" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                <svg class="icon-check" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span id="copyBtnText">Copy lollavenkatbhuvan@gmail.com</span>
+            </button>
+          </div>
+        </div>
+
+        <dl class="contact-rows" data-reveal>
+          <div class="contact-row">
+            <dt class="muted">Email</dt>
+            <dd><a href="mailto:lollavenkatbhuvan@gmail.com" class="link">lollavenkatbhuvan@gmail.com</a></dd>
+          </div>
+          <div class="contact-row">
+            <dt class="muted">GitHub</dt>
+            <dd><a href="https://github.com/bhuvi3773" target="_blank" rel="noopener noreferrer" class="link">github.com/bhuvi3773</a></dd>
+          </div>
+          <div class="contact-row">
+            <dt class="muted">LinkedIn</dt>
+            <dd><a href="https://linkedin.com/in/venkat-bhuvan-lolla-019148276" target="_blank" rel="noopener noreferrer" class="link">venkat-bhuvan-lolla</a></dd>
+          </div>
+          <div class="contact-row">
+            <dt class="muted">Location</dt>
+            <dd>Vijayawada, India</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
   </main>
 
+  <!-- Designed Closing Footer -->
+  <footer class="site-footer wrap">
+    <div class="footer-top">
+      <div class="footer-links">
+        <a href="#work" class="link small">Work</a>
+        <a href="#templates" class="link small">Templates</a>
+        <a href="#experience" class="link small">Experience</a>
+        <a href="resume.html" class="link small">Resume</a>
+      </div>
+      <a href="#top" class="link small">Back to top</a>
+    </div>
+    <div class="footer-wordmark display" aria-hidden="true">VENKATA BHUVAN</div>
+    <p class="small muted footer-legal">Venkata Bhuvan Lolla, 2026. Built with HTML, CSS, and GSAP ScrollTrigger.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+  <script src="assets/scenes/stage.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
