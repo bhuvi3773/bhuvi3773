@@ -45,6 +45,7 @@
   </script>
 </head>
 <body id="top">
+  <div class="scroll-progress" aria-hidden="true"></div>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- Grounded Top Navigation -->
@@ -61,9 +62,10 @@
 
       <div class="header-actions">
         <button id="motionToggle" class="motion-toggle" type="button" aria-pressed="true" aria-label="Toggle page animations">
+          <span class="motion-dot" aria-hidden="true"></span>
           <span class="motion-label">Motion: On</span>
         </button>
-        <a href="#contact" class="button nav-cta">Contact</a>
+        <a href="#contact" class="button nav-cta" data-magnetic>Contact</a>
         <button id="mobileMenuBtn" class="menu-trigger" type="button" aria-expanded="false" aria-controls="mobileDrawer">
           Menu
         </button>
@@ -104,13 +106,13 @@
           </p>
 
           <div class="hero-actions" data-rise style="--i:2">
-            <a href="#work" class="button hero-btn">
+            <a href="#work" class="button hero-btn" data-magnetic>
               <span>Explore work</span>
               <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                 <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </a>
-            <a href="resume.html" class="link hero-text-link">Resume</a>
+            <a href="resume.html" class="button-ghost hero-secondary-pill">Resume</a>
             <a href="https://github.com/bhuvi3773" target="_blank" rel="noopener noreferrer" class="link hero-text-link">GitHub</a>
             <a href="https://linkedin.com/in/venkat-bhuvan-lolla-019148276" target="_blank" rel="noopener noreferrer" class="link hero-text-link">LinkedIn</a>
           </div>
@@ -148,11 +150,21 @@
           <div class="work-info-col">
             <div class="work-header-row">
               <h2 id="work-heading" class="head" data-lines>Flagship systems</h2>
-              <span class="stage-counter nums" id="stageCounter" aria-live="polite">1 of 4</span>
+              <div class="stage-telemetry">
+                <svg class="stage-dial" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                  <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-opacity="0.2" stroke-width="1.5"/>
+                  <circle class="stage-dial-arc" cx="14" cy="14" r="11" stroke="#a08672" stroke-width="1.75" stroke-linecap="round" stroke-dasharray="69.1" stroke-dashoffset="69.1" transform="rotate(-90 14 14)"/>
+                  <g class="stage-dial-blades" transform="translate(14 14)">
+                    <path d="M0 -5V5M-5 0H5" stroke="#a08672" stroke-width="1.5" stroke-linecap="round"/>
+                  </g>
+                </svg>
+                <span class="stage-counter nums" id="stageCounter" aria-live="polite">1 of 4</span>
+              </div>
             </div>
 
-            <!-- Interactive Project Selector -->
+            <!-- Interactive Project Selector with Sliding Active Pill -->
             <div class="exhibit-tabs" role="tablist" aria-label="Select flagship project">
+              <span class="exhibit-tab-pill" aria-hidden="true"></span>
               <button class="exhibit-tab is-active" role="tab" aria-selected="true" data-step="0" type="button">Snappy Gifts</button>
               <button class="exhibit-tab" role="tab" aria-selected="false" data-step="1" type="button">GoLive</button>
               <button class="exhibit-tab" role="tab" aria-selected="false" data-step="2" type="button">Fetal Health</button>
@@ -174,8 +186,11 @@
                 </ul>
                 <p class="exhibit-stack muted">Next.js, React 19, TypeScript, Prisma ORM, Playwright</p>
                 <div class="exhibit-links">
-                  <a href="https://snappy-gifts-lh78s2g3g-bhuvans-projects-562d62e1.vercel.app" target="_blank" rel="noopener noreferrer" class="button">Launch live app</a>
-                  <a href="https://github.com/bhuvi3773/Snappy_gifts" target="_blank" rel="noopener noreferrer" class="link">View repository</a>
+                  <a href="https://snappy-gifts-lh78s2g3g-bhuvans-projects-562d62e1.vercel.app" target="_blank" rel="noopener noreferrer" class="button" data-magnetic>
+                    <span>Launch live app</span>
+                    <svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                  <a href="https://github.com/bhuvi3773/Snappy_gifts" target="_blank" rel="noopener noreferrer" class="button-ghost">View repository</a>
                 </div>
               </article>
 
@@ -191,8 +206,11 @@
                 </ul>
                 <p class="exhibit-stack muted">Next.js 16, React 19, TypeScript, PostgreSQL, Prisma ORM</p>
                 <div class="exhibit-links">
-                  <a href="https://golive-gray.vercel.app" target="_blank" rel="noopener noreferrer" class="button">Launch live app</a>
-                  <a href="https://github.com/bhuvi3773/golive_classes" target="_blank" rel="noopener noreferrer" class="link">View repository</a>
+                  <a href="https://golive-gray.vercel.app" target="_blank" rel="noopener noreferrer" class="button" data-magnetic>
+                    <span>Launch live app</span>
+                    <svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                  <a href="https://github.com/bhuvi3773/golive_classes" target="_blank" rel="noopener noreferrer" class="button-ghost">View repository</a>
                 </div>
               </article>
 
@@ -208,7 +226,10 @@
                 </ul>
                 <p class="exhibit-stack muted">Python, TensorFlow, ResNet-50, MobileNet, OpenCV, Flask</p>
                 <div class="exhibit-links">
-                  <a href="https://github.com/bhuvi3773/Fetall_Health_Monitoring" target="_blank" rel="noopener noreferrer" class="button">Inspect code</a>
+                  <a href="https://github.com/bhuvi3773/Fetall_Health_Monitoring" target="_blank" rel="noopener noreferrer" class="button" data-magnetic>
+                    <span>Inspect code</span>
+                    <svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
                 </div>
               </article>
 
@@ -224,7 +245,10 @@
                 </ul>
                 <p class="exhibit-stack muted">Python, Pandas, NumPy, Seaborn, Matplotlib</p>
                 <div class="exhibit-links">
-                  <a href="https://github.com/bhuvi3773/ds_VenkataBhuvan" target="_blank" rel="noopener noreferrer" class="button">Inspect notebook</a>
+                  <a href="https://github.com/bhuvi3773/ds_VenkataBhuvan" target="_blank" rel="noopener noreferrer" class="button" data-magnetic>
+                    <span>Inspect notebook</span>
+                    <svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
                 </div>
               </article>
 
@@ -234,6 +258,7 @@
           <!-- Right Column: Lit Starting-Page Visual Exhibits -->
           <div class="work-media-col">
             <div class="exhibit-viewport">
+              <div class="exhibit-beat-rail" aria-hidden="true"><span class="exhibit-beat-fill"></span></div>
 
               <figure class="exhibit-media is-active" data-step="0" data-ui>
                 <div class="exhibit-chrome">
@@ -304,6 +329,10 @@
             <p class="templates-intro muted">
               Responsive web templates designed and deployed for retail, logistics, healthcare, and hospitality domains.
             </p>
+            <div class="gallery-hud" aria-hidden="true">
+              <span class="gallery-counter nums" id="galleryCounter">1 of 5</span>
+              <span class="gallery-rail"><span class="gallery-rail-fill"></span></span>
+            </div>
           </div>
         </div>
 
@@ -318,7 +347,7 @@
                 <h3 class="lead template-name">Hawthorn Bookstore</h3>
                 <p class="muted template-summary">Literary catalog with instant indexing, genre filters, and persistent cart drawer.</p>
                 <div class="template-actions">
-                  <a href="https://bookstore-ecommerce-eight.vercel.app" target="_blank" rel="noopener noreferrer" class="link">Visit live site</a>
+                  <a href="https://bookstore-ecommerce-eight.vercel.app" target="_blank" rel="noopener noreferrer" class="button-ghost template-cta">Visit live site <svg class="btn-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
                   <a href="https://github.com/bhuvi3773/Bookstore_Ecommerce" target="_blank" rel="noopener noreferrer" class="link muted">Source</a>
                 </div>
               </div>
@@ -334,7 +363,7 @@
                 <h3 class="lead template-name">DTDC Express Logistics</h3>
                 <p class="muted template-summary">Consignment tracking interface, freight calculator, and pincode lookup.</p>
                 <div class="template-actions">
-                  <a href="https://github.com/bhuvi3773/DTDC_Courier" target="_blank" rel="noopener noreferrer" class="link">Inspect codebase</a>
+                  <a href="https://github.com/bhuvi3773/DTDC_Courier" target="_blank" rel="noopener noreferrer" class="button-ghost template-cta">Inspect codebase <svg class="btn-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
                 </div>
               </div>
             </article>
@@ -349,7 +378,7 @@
                 <h3 class="lead template-name">Aura Aesthetics Clinic</h3>
                 <p class="muted template-summary">Dermatology procedure directory, specialist profiles, and appointment booking.</p>
                 <div class="template-actions">
-                  <a href="https://cosmetics-clinic-website.vercel.app" target="_blank" rel="noopener noreferrer" class="link">Visit live site</a>
+                  <a href="https://cosmetics-clinic-website.vercel.app" target="_blank" rel="noopener noreferrer" class="button-ghost template-cta">Visit live site <svg class="btn-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
                   <a href="https://github.com/bhuvi3773/cosmetics-clinic-website" target="_blank" rel="noopener noreferrer" class="link muted">Source</a>
                 </div>
               </div>
@@ -365,7 +394,7 @@
                 <h3 class="lead template-name">Setu Relocation Movers</h3>
                 <p class="muted template-summary">Intercity moving cost estimator built on distance and home inventory volume.</p>
                 <div class="template-actions">
-                  <a href="https://packers-movers-tan.vercel.app" target="_blank" rel="noopener noreferrer" class="link">Visit live site</a>
+                  <a href="https://packers-movers-tan.vercel.app" target="_blank" rel="noopener noreferrer" class="button-ghost template-cta">Visit live site <svg class="btn-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
                   <a href="https://github.com/bhuvi3773/Packers_Movers" target="_blank" rel="noopener noreferrer" class="link muted">Source</a>
                 </div>
               </div>
@@ -381,7 +410,7 @@
                 <h3 class="lead template-name">Wanderlust Travel Agency</h3>
                 <p class="muted template-summary">International holiday itineraries, package tiers, and direct tour inquiries.</p>
                 <div class="template-actions">
-                  <a href="https://travel-agency-eight.vercel.app" target="_blank" rel="noopener noreferrer" class="link">Visit live site</a>
+                  <a href="https://travel-agency-eight.vercel.app" target="_blank" rel="noopener noreferrer" class="button-ghost template-cta">Visit live site <svg class="btn-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
                   <a href="https://github.com/bhuvi3773/Travel_agency" target="_blank" rel="noopener noreferrer" class="link muted">Source</a>
                 </div>
               </div>
@@ -405,6 +434,7 @@
 
         <div class="story__body">
           <div class="role-list" data-stagger-group>
+            <span class="timeline-track" aria-hidden="true"><span class="timeline-fill"></span></span>
 
             <article class="role-block" data-reveal>
               <div class="role-head">
@@ -478,7 +508,10 @@
           </p>
 
           <div class="contact-actions" data-reveal>
-            <a href="mailto:lollavenkatbhuvan@gmail.com" class="button">Email Venkata</a>
+            <a href="mailto:lollavenkatbhuvan@gmail.com" class="button" data-magnetic>
+              <span>Email Venkata</span>
+              <svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
 
             <button id="copyEmailBtn" class="copy-btn" type="button">
               <span class="copy-icon-wrap" aria-hidden="true">
@@ -487,7 +520,7 @@
                   <path d="M3 11V3H11" stroke="currentColor" stroke-width="1.5"/>
                 </svg>
                 <svg class="icon-check" width="16" height="16" viewBox="0 0 16 16" fill="none">
-                  <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path class="check-path" d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18" stroke-dashoffset="18"/>
                 </svg>
               </span>
               <span id="copyBtnText">Copy lollavenkatbhuvan@gmail.com</span>
