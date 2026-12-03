@@ -445,23 +445,36 @@ p {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 1.75rem;
+  gap: 0.75rem;
 }
 
 .portrait-figure {
-  width: clamp(148px, 16vw, 210px);
-  aspect-ratio: 1 / 1;
-  border-radius: 50%;
+  position: relative;
+  width: min(100%, 340px);
+  aspect-ratio: 4 / 5;
   overflow: clip;
-  background-color: var(--surface);
-  padding: 4px;
+  background-color: transparent;
+  -webkit-mask-image: linear-gradient(to bottom, #000 66%, rgba(0, 0, 0, 0) 98%);
+  mask-image: linear-gradient(to bottom, #000 66%, rgba(0, 0, 0, 0) 98%);
 }
 
 .portrait-img {
   width: 100%;
   height: 100%;
-  border-radius: 50%;
   object-fit: cover;
+  object-position: center top;
+  background-color: transparent;
+  opacity: 0.98;
+}
+
+.portrait-signal-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  opacity: 0.72;
 }
 
 .hero-facts {
@@ -489,6 +502,10 @@ p {
     align-items: center;
     flex-wrap: wrap;
     gap: 1.5rem;
+  }
+  .portrait-figure {
+    width: clamp(180px, 42vw, 240px);
+    flex-shrink: 0;
   }
   .hero-facts {
     flex: 1;
@@ -520,11 +537,12 @@ p {
     animation-delay: calc(180ms + var(--i, 0) * 100ms);
   }
   html.js:not(.reduce-motion) .portrait-figure[data-open] {
-    clip-path: circle(0% at 50% 50%);
-    animation: iris-open 950ms var(--ease-expo) 140ms forwards;
+    opacity: 0;
+    clip-path: inset(10% 0 0 0);
+    animation: portrait-unveil 950ms var(--ease-expo) 140ms forwards;
   }
-  html.js:not(.reduce-motion) .portrait-figure[data-open] img {
-    transform: scale(1.1);
+  html.js:not(.reduce-motion) .portrait-figure[data-open] .portrait-img {
+    transform: scale(1.04);
     animation: img-settle 1100ms var(--ease-expo) 140ms forwards;
   }
 }
@@ -535,8 +553,8 @@ p {
 @keyframes hero-rise {
   to { opacity: 1; transform: none; }
 }
-@keyframes iris-open {
-  to { clip-path: circle(55% at 50% 50%); }
+@keyframes portrait-unveil {
+  to { opacity: 1; clip-path: inset(0 0 0 0); }
 }
 @keyframes img-settle {
   to { transform: none; }
@@ -546,12 +564,12 @@ p {
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     html.js:not(.reduce-motion) .portrait-figure {
-      animation: hero-drift linear both, iris-open 950ms var(--ease-expo) 140ms forwards;
+      animation: hero-drift linear both, portrait-unveil 950ms var(--ease-expo) 140ms forwards;
       animation-timeline: view(), auto;
       animation-range: exit 0% exit 100%, normal;
     }
     @keyframes hero-drift {
-      to { transform: translateY(8%); }
+      to { transform: translateY(6%); }
     }
   }
 }

@@ -380,6 +380,157 @@
 
   initMotionLayer();
 
+  // --------------------------------------------------------------------------
+  // 9. Studio Cutout Portrait Signal Overlay (Halftone Matrix + Rim Shimmer)
+  // --------------------------------------------------------------------------
+  const initPortraitSignal = () => {
+    const figure = document.querySelector('.portrait-figure');
+    const img = figure?.querySelector('.portrait-img');
+    const canvas = figure?.querySelector('.portrait-signal-canvas');
+    if (!figure || !img || !canvas) return null;
+
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return null;
+
+    let dots = [];
+    let cssW = 0;
+    let cssH = 0;
+    let rafId = 0;
+    let inView = true;
+    let pointer = { x: -999, y: -999, active: false };
+
+    const sampleDots = () => {
+      const rect = figure.getBoundingClientRect();
+      cssW = Math.max(160, Math.round(rect.width));
+      cssH = Math.max(200, Math.round(rect.height));
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(cssW * dpr);
+      canvas.height = Math.round(cssH * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const off = document.createElement('canvas');
+      off.width = cssW;
+      off.height = cssH;
+      const octx = off.getContext('2d', { willReadFrequently: true });
+      if (!octx || !img.naturalWidth || !img.naturalHeight) return;
+
+      // Match CSS object-fit: cover; object-position: center top
+      const scale = Math.max(cssW / img.naturalWidth, cssH / img.naturalHeight);
+      const dw = img.naturalWidth * scale;
+      const dh = img.naturalHeight * scale;
+      const dx = (cssW - dw) * 0.5;
+      octx.drawImage(img, dx, 0, dw, dh);
+
+      const { data } = octx.getImageData(0, 0, cssW, cssH);
+      const step = 4;
+      const nextDots = [];
+      let row = 0;
+
+      for (let y = 2; y < cssH; y += step, row++) {
+        const offsetX = (row % 2) * (step * 0.5);
+        for (let x = 2 + offsetX; x < cssW; x += step) {
+          const idx = (Math.floor(y) * cssW + Math.floor(x)) * 4;
+          const a = data[idx + 3];
+          if (a < 45) continue;
+
+          const r = data[idx];
+          const g = data[idx + 1];
+          const b = data[idx + 2];
+          const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+          if (lum < 0.15) continue;
+
+          const warm = (r - b) / 255 > 0.045;
+          nextDots.push({
+            x,
+            y,
+            lum,
+            warm,
+            phase: (x * 0.038) + (y * 0.029)
+          });
+        }
+      }
+      dots = nextDots;
+    };
+
+    const drawFrame = (timeMs) => {
+      ctx.clearRect(0, 0, cssW, cssH);
+      const t = timeMs * 0.0018;
+      const animate = isMotionAllowed();
+
+      for (let i = 0; i < dots.length; i++) {
+        const d = dots[i];
+        let boost = 0;
+        if (animate && pointer.active) {
+          const distSq = (d.x - pointer.x) ** 2 + (d.y - pointer.y) ** 2;
+          if (distSq < 4900) boost = (1 - Math.sqrt(distSq) / 70) * 0.42;
+        }
+        const wave = animate ? (Math.sin(t + d.phase) * 0.5 + 0.5) * 0.16 : 0.06;
+        const radius = (0.34 + d.lum * 0.72 + boost * 0.62) * (0.9 + wave * 0.3);
+        const alpha = Math.min(0.62, (0.08 + d.lum * 0.21 + boost * 0.36) * (0.85 + wave));
+
+        ctx.fillStyle = d.warm
+          ? `rgba(218, 166, 118, ${alpha.toFixed(3)})`
+          : `rgba(242, 242, 242, ${alpha.toFixed(3)})`;
+        ctx.beginPath();
+        ctx.arc(d.x, d.y, radius, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    };
+
+    const tick = (now) => {
+      rafId = 0;
+      if (!inView || !isMotionAllowed()) {
+        drawFrame(0);
+        return;
+      }
+      drawFrame(now);
+      rafId = window.requestAnimationFrame(tick);
+    };
+
+    const start = () => {
+      sampleDots();
+      if (rafId) window.cancelAnimationFrame(rafId);
+      if (isMotionAllowed() && inView) {
+        rafId = window.requestAnimationFrame(tick);
+      } else {
+        drawFrame(0);
+      }
+    };
+
+    figure.addEventListener('pointermove', (e) => {
+      const r = figure.getBoundingClientRect();
+      pointer.x = e.clientX - r.left;
+      pointer.y = e.clientY - r.top;
+      pointer.active = true;
+    });
+    figure.addEventListener('pointerleave', () => {
+      pointer.active = false;
+    });
+
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        inView = entries[0].isIntersecting;
+        if (inView && isMotionAllowed() && !rafId && dots.length) {
+          rafId = window.requestAnimationFrame(tick);
+        }
+      }, { threshold: 0.05 });
+      io.observe(figure);
+    }
+
+    let resizeTimer = null;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(start, 180);
+    });
+
+    if (img.complete && img.naturalWidth) start();
+    else img.addEventListener('load', start, { once: true });
+
+    return { syncMotion: start };
+  };
+
+  const portraitSignal = initPortraitSignal();
+
   const motionToggleBtn = document.getElementById('motionToggle');
   const motionLabel = motionToggleBtn?.querySelector('.motion-label');
 
@@ -424,6 +575,7 @@
           if (window.ScrollTrigger) window.ScrollTrigger.refresh();
         }
       }
+      portraitSignal?.syncMotion();
     });
   }
 })();
